@@ -4,4 +4,4 @@ This project holds classes for persist resourcebundles into the database or quer
 
 ###Dependencies
 
-It extends from the parent project [persistence-api](https://github.com/lightblueseas/persistence-api). In the parent project are managed all dependencies versions for hibernate, spring, cxf-apache and others.
+It extends from the parent project [mvn-persistence-parent](https://github.com/lightblueseas/mvn-parent-projects/tree/master/mvn-java-parent/mvn-persistence-parent) which uses the [persistence-api](https://github.com/lightblueseas/persistence-api). In the parent project are managed all dependencies versions for hibernate, spring, cxf-apache and others.
