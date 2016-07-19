@@ -18,6 +18,10 @@
 
  - add new entity class to the persistence.xml
 
+#Optional if needed for rest services
 
+ - create a domain service interface
+
+ - create implementation of domain service interface
 
 
