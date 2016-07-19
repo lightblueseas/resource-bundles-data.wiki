@@ -18,6 +18,8 @@
 
  - add new entity class to the persistence.xml
 
+ - add new test entries in the insert script for unit testing 
+
 #Optional if needed for rest resources
 
  - create a domain service interface
