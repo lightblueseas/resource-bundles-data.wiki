@@ -18,10 +18,20 @@
 
  - add new entity class to the persistence.xml
 
-#Optional if needed for rest services
+#Optional if needed for rest resources
 
  - create a domain service interface
 
  - create implementation of domain service interface
+
+ - create a RestfulResource interface
+
+ - create implementation of RestfulResource interface
+
+ - create a RestClient if not exists that extends the AbstractRestClient
+
+ - Add RestfulResource interface as attribute to the RestClient and initialize in constructor
+
+ - Add RestfulResource interface to the web-application-context.xml
 
 
