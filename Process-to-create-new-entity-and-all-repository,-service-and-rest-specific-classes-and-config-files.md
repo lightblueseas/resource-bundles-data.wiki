@@ -2,6 +2,8 @@
 
  - create a entity
 
+ - create a factory method for the entity
+
  - create a repository(dao class)
 
  - create a business service interface
